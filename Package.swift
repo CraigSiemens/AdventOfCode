@@ -4,7 +4,7 @@
 import PackageDescription
 import Foundation
 
-let years = 2017...2025
+let years = 2017...2026
 
 var package = Package(
     name: "Advent of Code",
